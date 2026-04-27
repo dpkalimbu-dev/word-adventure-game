@@ -47,11 +47,11 @@ The game helps children practice **word arrangement and spelling** in a fun and 
 
 ## 📸 Screenshots
 
-![[Game Start Screen](images/screenshot1.png)]
-![[Spelling Mode](images/screenshot2.png)]
-![[Win Screen](images/screenshot3.png)]
+![Game Start Screen](images/screenshot1.png)
 
----
+![Spelling Mode](images/screenshot2.png)
+
+![Win Screen](images/screenshot3.png)
 
 ## 📂 Project Structure
 
